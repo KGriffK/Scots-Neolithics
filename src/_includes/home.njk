@@ -58,6 +58,16 @@ layout: base.njk
     </ul>
   </section>
 
+  <section aria-labelledby="more-h">
+    <h2 id="more-h">Find out more about the tomb</h2>
+    <ul class="links">
+      {% for r in friends.resources %}
+        <li><a href="{{ r.url }}" rel="noopener noreferrer">{{ r.name }}</a></li>
+      {% endfor %}
+    </ul>
+    <p><a href="{{ '/friends/' | url }}">Our friends and supporters &rarr;</a></p>
+  </section>
+
   {% if collections.posts.length %}
   <section aria-labelledby="news-h">
     <h2 id="news-h">Latest news</h2>

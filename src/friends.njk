@@ -2,7 +2,7 @@
 layout: page.njk
 title: Friends
 permalink: /friends/
-description: The organisations that support and look after the Haylie Tomb.
+description: The organisations that support the Haylie Tomb, and where to find out more about it.
 ---
 <p>The Haylie Tomb has good friends. These are the organisations that look after it, support us and know more about it.</p>
 <ul class="grid one friends">
@@ -10,6 +10,17 @@ description: The organisations that support and look after the Haylie Tomb.
   <li class="card">
     <h2><a href="{{ f.url }}" rel="noopener noreferrer">{{ f.name }}</a></h2>
     <p>{{ f.text }}</p>
+  </li>
+{% endfor %}
+</ul>
+
+<h2>Find out more about the tomb</h2>
+<p>Images, a video tour and some further reading. These links go to other websites.</p>
+<ul class="grid one friends">
+{% for r in friends.resources %}
+  <li class="card">
+    <h3><a href="{{ r.url }}" rel="noopener noreferrer">{{ r.name }}</a></h3>
+    <p>{{ r.text }}</p>
   </li>
 {% endfor %}
 </ul>

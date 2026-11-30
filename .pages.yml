@@ -103,6 +103,20 @@ content:
           - name: text
             label: Description
             type: text
+      - name: resources
+        label: Find out more links
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Title
+            type: string
+          - name: url
+            label: Website address
+            type: string
+          - name: text
+            label: Description
+            type: text
 
   - name: site
     label: Site settings (location)

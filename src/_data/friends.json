@@ -19,6 +19,33 @@
       "name": "North Ayrshire Council (NAC)",
       "url": "https://www.north-ayrshire.gov.uk/",
       "text": "Their Common Good Fund owns the site."
+    },
+    {
+      "name": "Neolithic Studies Group UK",
+      "url": "https://neolithic.org.uk/",
+      "text": "A UK group for people interested in the study of the Neolithic."
+    }
+  ],
+  "resources": [
+    {
+      "name": "Historic images of the Haylie Tomb (Historic Environment Scotland)",
+      "url": "https://www.trove.scot/place/41155",
+      "text": "A collection of images of the tomb from the 1800s onwards."
+    },
+    {
+      "name": "Video tour of the Haylie Neolithic Tomb (North Ayrshire Council)",
+      "url": "https://naheritage.co.uk/new-video-tour-of-haylie-neolithic-tomb",
+      "text": "A video tour of the tomb."
+    },
+    {
+      "name": "Largs Neolithic Tomb was built before the pyramids (Largs and Millport News)",
+      "url": "https://www.largsandmillportnews.com/news/25195066.largs-neolithic-tomb-built-pyramids/",
+      "text": "A local newspaper article about the tomb."
+    },
+    {
+      "name": "Largs Tomb (Adventures Around Scotland)",
+      "url": "https://www.adventuresaroundscotland.com/scotland-travel-blog/off-the-beaten-track-walks-castle-hill-largs",
+      "text": "A travel blog post on an off-the-beaten-track walk at Castle Hill, Largs."
     }
   ]
 }
