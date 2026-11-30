@@ -116,6 +116,14 @@ nav a:hover, nav a[aria-current="page"] { color: #fff; border-bottom-color: #e3a
 .site-footer { margin-top: 4rem; padding: 2rem 0; background: var(--deep); color: #cfc8b8; font-size: .9rem; }
 .site-footer p { margin: 0 0 .25rem; }
 
+/* Small screens: menu becomes a grid of large tap targets */
+@media (max-width: 40rem) {
+  .bar { display: block; }
+  nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .5rem; margin-top: .75rem; }
+  nav a { text-align: center; padding: .65rem .5rem; border: 1px solid rgba(255, 255, 255, .3); border-radius: 4px; }
+  nav a:hover, nav a[aria-current="page"] { background: rgba(255, 255, 255, .14); border-color: #e3a95a; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
