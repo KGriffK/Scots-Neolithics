@@ -4,7 +4,7 @@ media:
 
 content:
   - name: posts
-    label: Posts
+    label: News posts
     type: collection
     path: src/posts
     filename: "{year}-{month}-{day}-{primary}.md"
@@ -32,12 +32,87 @@ content:
         label: Text
         type: rich-text
 
-  - name: about
-    label: About page
+  - name: home
+    label: Home page text
     type: file
-    path: src/about.md
+    path: src/index.md
     fields:
-      - name: title
+      - name: tagline
+        label: Headline
+        type: string
+      - name: subtitle
+        label: Sub-headline
         type: string
       - name: body
+        label: Text
         type: rich-text
+
+  - name: tour
+    label: Request a tour page
+    type: file
+    path: src/tour.md
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: involved
+    label: Get involved page
+    type: file
+    path: src/get-involved.md
+    fields:
+      - name: body
+        label: Text
+        type: rich-text
+
+  - name: team
+    label: Team
+    type: file
+    path: src/_data/team.json
+    format: json
+    fields:
+      - name: members
+        label: Members
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: role
+            label: Role
+            type: string
+
+  - name: friends
+    label: Friends
+    type: file
+    path: src/_data/friends.json
+    format: json
+    fields:
+      - name: friends
+        label: Friends
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: url
+            label: Website address
+            type: string
+          - name: text
+            label: Description
+            type: text
+
+  - name: site
+    label: Site settings (location)
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - name: gridRef
+        label: OS grid reference
+        type: string
+      - name: what3words
+        label: what3words (three words separated by dots)
+        type: string

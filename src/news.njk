@@ -1,0 +1,13 @@
+---
+layout: page.njk
+title: News
+permalink: /news/
+---
+{% if collections.posts.length == 0 %}
+  <p>Nothing posted yet.</p>
+{% endif %}
+<div class="grid one">
+{% for post in collections.posts %}
+  {% include "post-card.njk" %}
+{% endfor %}
+</div>

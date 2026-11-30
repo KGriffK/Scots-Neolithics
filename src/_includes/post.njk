@@ -1,9 +1,10 @@
 ---
 layout: base.njk
 ---
-<article>
+<article class="wrap prose page">
+  <p class="back"><a href="{{ '/news/' | url }}">&larr; All news</a></p>
   <h1>{{ title }}</h1>
   <p class="meta">{{ page.date | dateDisplay }}</p>
   {{ content | safe }}
-  {% if link %}<p><a class="more" href="{{ link }}" rel="noopener">Read more &rarr;</a></p>{% endif %}
+  {% if link %}<p class="actions"><a class="btn" href="{{ link }}" rel="noopener noreferrer">Read more &rarr;</a></p>{% endif %}
 </article>

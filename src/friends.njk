@@ -1,0 +1,15 @@
+---
+layout: page.njk
+title: Friends
+permalink: /friends/
+description: The organisations that support and look after the Haylie Tomb.
+---
+<p>The Haylie Tomb has good friends. These are the organisations that look after it, support us and know more about it.</p>
+<ul class="grid one friends">
+{% for f in friends.friends %}
+  <li class="card">
+    <h2><a href="{{ f.url }}" rel="noopener noreferrer">{{ f.name }}</a></h2>
+    <p>{{ f.text }}</p>
+  </li>
+{% endfor %}
+</ul>

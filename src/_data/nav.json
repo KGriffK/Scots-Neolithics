@@ -1,0 +1,7 @@
+[
+  { "title": "Home", "url": "/" },
+  { "title": "News", "url": "/news/" },
+  { "title": "Request a tour", "url": "/tour/" },
+  { "title": "Get involved", "url": "/get-involved/" },
+  { "title": "Friends", "url": "/friends/" }
+]

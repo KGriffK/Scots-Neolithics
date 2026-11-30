@@ -1,0 +1,12 @@
+{
+  "layout": "page.njk",
+  "title": "Request a tour",
+  "permalink": "/tour/",
+  "description": "Ask for a free guided tour of the Haylie Neolithic Tomb in Largs.",
+  "formSubject": "Tour request: Haylie Tomb",
+  "formMessageLabel": "Anything else we should know",
+  "formExtras": [
+    { "label": "Number of people" },
+    { "label": "Preferred dates or times" }
+  ]
+}

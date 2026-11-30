@@ -6,6 +6,8 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date)
   );
 
+  eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+
   eleventyConfig.addFilter("dateDisplay", (d) =>
     new Date(d).toLocaleDateString("en-GB", {
       day: "numeric",

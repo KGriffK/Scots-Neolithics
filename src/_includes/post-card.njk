@@ -1,0 +1,5 @@
+<article class="card post-card">
+  <p class="meta">{{ post.date | dateDisplay }}</p>
+  <h3><a href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+  {% if post.data.link %}<p><a href="{{ post.data.link }}" rel="noopener noreferrer">Read more &rarr;</a></p>{% endif %}
+</article>

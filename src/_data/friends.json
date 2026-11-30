@@ -1,0 +1,24 @@
+{
+  "friends": [
+    {
+      "name": "Largs Museum and Historical Society",
+      "url": "https://artuk.org/visit/venues/largs-museum-7342",
+      "text": "Holds more information and some related exhibits."
+    },
+    {
+      "name": "Historic Environment Scotland (HES)",
+      "url": "https://www.historicenvironment.scot/",
+      "text": "The Haylie Tomb is a Scheduled Monument."
+    },
+    {
+      "name": "Archaeology Scotland (AS)",
+      "url": "https://www.archaeologyscotland.org.uk/",
+      "text": "The Haylie Tomb is one of AS's 115 Adopt-a-Monument projects, and is supported by them."
+    },
+    {
+      "name": "North Ayrshire Council (NAC)",
+      "url": "https://www.north-ayrshire.gov.uk/",
+      "text": "Their Common Good Fund owns the site."
+    }
+  ]
+}
