@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title + " | " if title }}Scottish Society of Neolithic Tombsters</title>
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | url }}">Scottish Society of Neolithic Tombsters</a>
+    <nav>
+      <a href="{{ '/' | url }}">News</a>
+      <a href="{{ '/about/' | url }}">About</a>
+    </nav>
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+  <footer>Scottish Society of Neolithic Tombsters</footer>
+</body>
+</html>

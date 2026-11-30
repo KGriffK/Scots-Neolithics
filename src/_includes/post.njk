@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<article>
+  <h1>{{ title }}</h1>
+  <p class="meta">{{ page.date | dateDisplay }}</p>
+  {{ content | safe }}
+  {% if link %}<p><a class="more" href="{{ link }}" rel="noopener">Read more &rarr;</a></p>{% endif %}
+</article>

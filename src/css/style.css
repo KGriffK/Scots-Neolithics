@@ -1,0 +1,11 @@
+:root { --ink: #2b2a27; --stone: #f1eee8; --moss: #4a5d3a; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 18px/1.6 Georgia, serif; color: var(--ink); background: var(--stone); }
+header, main, footer { max-width: 42rem; margin: 0 auto; padding: 1rem; }
+header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; border-bottom: 2px solid var(--moss); }
+.brand { font-weight: bold; text-decoration: none; color: var(--moss); }
+nav a { margin-left: 1rem; }
+a { color: var(--moss); }
+.meta { color: #777; font-size: .9rem; margin-top: -.5rem; }
+.summary { margin-bottom: 1.5rem; }
+footer { color: #777; font-size: .85rem; border-top: 1px solid #ccc; margin-top: 3rem; }
